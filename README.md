@@ -172,11 +172,19 @@ A security-focused project. *(Add a short description of what TrustSnare does.)*
 
 <div align="center">
 
-[![Sanjeevani](https://github-readme-stats.vercel.app/api/pin/?username=Sachinsingh198&repo=Sanjeevani&theme=tokyonight&hide_border=true)](https://github.com/Sachinsingh198/Sanjeevani)
-[![Custom Video Broadcaster](https://github-readme-stats.vercel.app/api/pin/?username=Sachinsingh198&repo=Custom-Video-Broadcaster&theme=tokyonight&hide_border=true)](https://github.com/Sachinsingh198/Custom-Video-Broadcaster)
+<a href="https://github.com/Sachinsingh198/Sanjeevani">
+  <img src="https://opengraph.githubassets.com/1/Sachinsingh198/Sanjeevani" alt="Sanjeevani" width="48%">
+</a>
+<a href="https://github.com/Sachinsingh198/Video-broadcaster">
+  <img src="https://opengraph.githubassets.com/1/Sachinsingh198/Video-broadcaster" alt="Video Broadcaster" width="48%">
+</a>
 
-[![Enterprise RAG](https://github-readme-stats.vercel.app/api/pin/?username=Sachinsingh198&repo=EnterpriseGradeRagApplication&theme=tokyonight&hide_border=true)](https://github.com/Sachinsingh198/EnterpriseGradeRagApplication)
-[![TrustSnare](https://github-readme-stats.vercel.app/api/pin/?username=Sachinsingh198&repo=TrustSnare&theme=tokyonight&hide_border=true)](https://github.com/Sachinsingh198/TrustSnare)
+<a href="https://github.com/Sachinsingh198/Enterprise-RAG-App">
+  <img src="https://opengraph.githubassets.com/1/Sachinsingh198/Enterprise-RAG-App" alt="Enterprise RAG" width="48%">
+</a>
+<a href="https://github.com/Sachinsingh198/TrustSnare">
+  <img src="https://opengraph.githubassets.com/1/Sachinsingh198/TrustSnare" alt="TrustSnare" width="48%">
+</a>
 
 </div>
 
