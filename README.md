@@ -1,111 +1,227 @@
-## Hi there 👋 I'm Sachin Singh
+<div align="center">
 
-**Full-Stack Developer | AI/ML Engineer | LLM & RAG Specialist**
+<img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif" width="100%" />
 
-Passionate about building **production-ready applications** that leverage cutting-edge AI technologies. Proven track record of developing scalable solutions combining **backend systems, real-time data processing, and modern AI frameworks**.
+# 👨‍💻 Sactus
+
+**B.Tech CSE Student & AI Systems Builder** | Python · React · LangGraph · RAG · Voice AI · Multilingual NLP
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2EA043&center=true&vCenter=true&width=700&lines=Building+AI+for+Hindi+%26+Garhwali+speakers;Enterprise-grade+RAG+with+LangGraph+%26+Guardrails;Voice-first+healthcare+for+rural+Uttarakhand;Always+shipping%2C+always+learning)](https://github.com/Sachinsingh198)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sachinsingh198)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL_HERE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_HERE)
+
+![Open to Collaborate](https://img.shields.io/badge/🤝_Collaborations-Open-FF8C00?style=for-the-badge&labelColor=8B4000)
+![Learning](https://img.shields.io/badge/📚_Learning-Active-DC143C?style=for-the-badge&labelColor=8B0000)
+
+</div>
 
 ---
+
+### 🧭 Quick Navigation
+
+[📊 Stats](#-github-stats) · [👋 About](#-about-me) · [🛠️ Tech Stack](#️-tech-stack) · [🚀 Projects](#-featured-projects) · [🗺️ Roadmap](#️-roadmap) · [🎨 Approach](#-unique-approach) · [🤝 Contact](#-lets-build-something-together)
+
+---
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20&height=70&section=header&text=GitHub%20Stats&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sachinsingh198&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/Sachinsingh198)
+[![Streak](https://streak-stats.demolab.com/?user=Sachinsingh198&theme=tokyonight&hide_border=true)](https://github.com/Sachinsingh198)
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sachinsingh198&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/Sachinsingh198)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Sachinsingh198&theme=tokyo-night&hide_border=true)](https://github.com/Sachinsingh198)
+
+[![Trophies](https://github-profile-trophy.vercel.app/?username=Sachinsingh198&theme=tokyonight&no-frame=true&row=1&column=7)](https://github.com/Sachinsingh198)
+
+</div>
+
+---
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=11,20,24&height=70&section=header&text=About%20Me&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
+
+## 👋 About Me
+
+```ts
+const sactus: Developer = {
+  name:     "Sactus",
+  role:     "B.Tech CSE Student & AI Systems Builder",
+  college:  "Institute of Technology, Gopeshwar (VMSB Uttarakhand Technical University)",
+  location: "🏔️ Uttarakhand, India",
+
+  focus: [
+    "🩺 AI health triage for Hindi & Garhwali speakers (Project Sanjeevani)",
+    "🧠 Enterprise-grade RAG with LangGraph, guardrails & observability",
+    "🎙️ Voice AI — multilingual STT, TTS and voice consultation flows",
+    "🎨 Culturally grounded UI/UX for low-resource language communities",
+  ],
+
+  stack: {
+    languages: ["Python", "JavaScript", "Java", "C++"],
+    frontend:  ["React 19", "Vite", "Tailwind CSS", "HTML/CSS"],
+    ai_ml:     ["LangGraph", "NeMo Guardrails", "Qdrant", "Groq", "Portkey", "Gemini Embeddings"],
+    tooling:   ["Logfire", "LangSmith", "Git", "Windows/Linux"],
+  },
+
+  learning:  ["Advanced RAG patterns", "Indic-language speech AI", "System design"],
+  principle: "Useful · Culturally grounded · Tested · Always improving",
+};
+```
+
+---
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=20,24,25&height=70&section=header&text=Tech%20Stack&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+[![Skills](https://skillicons.dev/icons?i=python,js,java,cpp,react,vite,tailwind,html,css,git,vscode&theme=dark&perline=11)](https://skillicons.dev)
+
+</div>
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+**AI / ML & Backend**
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white)
+![NeMo Guardrails](https://img.shields.io/badge/NeMo_Guardrails-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+
+---
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=24,25,6&height=70&section=header&text=Featured%20Projects&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
 
 ## 🚀 Featured Projects
 
-### 🤖 **Enterprise RAG Application**
-- **Tech**: LLM, Retrieval-Augmented Generation, Python, FastAPI
-- **Impact**: Enterprise-grade document understanding and Q&A system
-- Advanced prompt engineering and vector databases
-- **[View Repository](https://github.com/Sachinsingh198/Enterprise-RAG-App)**
+### ⭐ Flagship: Sanjeevani — AI Rural Health Triage
 
-### 📹 **Video Broadcaster**
-- **Tech**: Real-time streaming, Backend systems, Node.js/FastAPI
-- **Impact**: Scalable real-time video distribution platform
-- Handling concurrent connections and low-latency delivery
-- **[View Repository](https://github.com/Sachinsingh198/Video-broadcaster)**
+**Sanjeevani** — *Healthcare that speaks your language.*
 
-### 📰 **AI News Aggregator**
-- **Tech**: LLMs, Web Scraping, Data Pipeline, Python
-- **Impact**: Intelligent content aggregation with AI-powered summarization
-- Real-time data processing and intelligent filtering
-- **[View Repository](https://github.com/Sachinsingh198/Ai-news-aggregator)**
+My capstone project: an AI-powered rural health advisory and triage platform built for **Hindi and Garhwali-speaking communities** in Uttarakhand's Garhwal Himalaya.
 
-### 🧠 **LangChain Projects**
-- **Tech**: LangChain, LLM Chains, Prompt Engineering
-- Advanced LLM orchestration and multi-step workflows
-- **[View Repository](https://github.com/Sachinsingh198/Langchain-KrishNaik)**
+- 🗣️ **Multilingual voice consultation** in Hindi and Garhwali
+- 🩺 **LangGraph-based triage logic** backed by a Qdrant RAG knowledge base
+- 👥 **Three roles** — patients, ASHA (community health) workers, and admins
+- 🌿 **Ayurvedic remedy suggestions**, eye screening, and offline patient logging
+- 🎨 **Himalayan design system** — deodar-pine green, aipan-art ochre CTAs, mountain-ridge motifs, tilak-style triage badges
 
-### 🤖 **AutoML Framework**
-- **Tech**: Machine Learning, Pipeline Automation, Model Optimization
-- Automated feature engineering and hyperparameter tuning
-- **[View Repository](https://github.com/Sachinsingh198/AutoML)**
+![React](https://img.shields.io/badge/-React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/-Tailwind_v4-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Qdrant](https://img.shields.io/badge/-Qdrant-DC244C?style=flat-square)
 
----
+[**→ Explore the repo**](https://github.com/Sachinsingh198/Sanjeevani)
 
-## 💻 Tech Stack
+### 🧠 Enterprise-Grade RAG Application
 
-| Category | Skills |
-|----------|--------|
-| **Languages** | Python, JavaScript, Java, C++ |
-| **AI/ML** | LangChain, RAG, LLMs, PyTorch, Scikit-learn, TensorFlow |
-| **Backend** | FastAPI, Node.js, REST APIs, Database Design |
-| **Frontend** | React, HTML, CSS, Responsive Design |
-| **Databases** | MongoDB, MySQL, PostgreSQL, Vector DBs |
-| **Tools & DevOps** | Git, GitHub, Docker, CI/CD, Cloud Technologies |
-| **Specializations** | Prompt Engineering, Fine-tuning, Real-time Systems |
+A modular RAG system engineered for reliability rather than demos:
 
----
+- 🔀 **LangGraph orchestration** — planner → retriever → responder pipeline with explicit state
+- 🛡️ **NeMo Guardrails + Colang rules** — custom `self_check_input` rail to block off-topic queries
+- 🌐 **Portkey AI gateway** in front of Groq-hosted `gpt-oss-20b`
+- 📚 **Qdrant** vector store with Gemini and FastEmbed embeddings
+- 🔭 **Observability** with Logfire and LangSmith
 
-## 🎯 Core Competencies
+![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Qdrant](https://img.shields.io/badge/-Qdrant-DC244C?style=flat-square)
 
-✅ **AI/ML Development**: Building LLM-powered applications, RAG systems, and intelligent pipelines  
-✅ **Full-Stack Development**: End-to-end application design from backend to frontend  
-✅ **System Design**: Scalable architectures for real-time and batch processing  
-✅ **Data Engineering**: Processing pipelines, feature engineering, model optimization  
-✅ **Problem Solving**: Algorithm design (DSA), optimization, and performance tuning  
+[**→ Explore the repo**](https://github.com/Sachinsingh198/EnterpriseGradeRagApplication)
+
+### 📌 Pinned Repositories
+
+<div align="center">
+
+[![Sanjeevani](https://github-readme-stats.vercel.app/api/pin/?username=Sachinsingh198&repo=Sanjeevani&theme=tokyonight&hide_border=true)](https://github.com/Sachinsingh198/Sanjeevani)
+[![RAG App](https://github-readme-stats.vercel.app/api/pin/?username=Sachinsingh198&repo=EnterpriseGradeRagApplication&theme=tokyonight&hide_border=true)](https://github.com/Sachinsingh198/EnterpriseGradeRagApplication)
+
+</div>
 
 ---
 
-## 📊 Experience Highlights
+### 💡 What I'm Building
 
-- **LLM & Generative AI**: Developing production applications with modern LLM frameworks
-- **Real-time Systems**: Building scalable, high-performance backend services
-- **Data Science**: ML models for classification, prediction, and NLP tasks
-- **Full-Stack Development**: Complete project ownership from concept to deployment
-- **Open Source**: Continuous learning and contribution to the developer community
+```mermaid
+graph TB
+    A[💻 Current Work] --> B[AI & Machine Learning]
+    A --> C[Web Development]
+    A --> D[Language Tech]
 
----
+    B --> B1[🧠 Agentic RAG with LangGraph]
+    B --> B2[🛡️ Guardrails & Observability]
+    B --> B3[🩺 Health Triage Logic]
 
-## 🌟 What Drives Me
+    C --> C1[⚛️ React 19 + Vite Apps]
+    C --> C2[🎨 Design Systems]
 
-🎯 **Building Impactful Solutions** - Creating applications that solve real-world problems  
-🔬 **Staying Cutting-Edge** - Constantly exploring AI advancements and modern tech stacks  
-🚀 **Scalability First** - Designing systems that grow with demand  
-📚 **Continuous Learning** - Mastering advanced concepts and best practices  
+    D --> D1[🎙️ Hindi / Garhwali Voice AI]
+    D --> D2[🌐 i18n & Translation]
 
----
-
-## 📈 Recent Focus Areas
-
-- 🤖 Building enterprise-grade LLM applications with RAG patterns
-- 🔗 Implementing real-time data pipelines and streaming systems
-- 🛠️ Full-stack development with modern frameworks and architectures
-- 📊 ML/AI model development and optimization
+    style A fill:#2EA043,color:#fff
+    style B fill:#FF6B6B,color:#fff
+    style C fill:#4ECDC4,color:#fff
+    style D fill:#FFD93D,color:#000
+```
 
 ---
 
-## 💼 Let's Connect
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,20,25&height=70&section=header&text=Roadmap&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
 
-- 🔗 **Interested in collaborating?** I'm open to challenging projects in AI/ML, full-stack development, and innovative startups
-- 📧 **Reach out** for opportunities, technical discussions, or project collaboration
-- ⭐ **Found something useful?** Star my repositories and let's build something great together
+## 🗺️ Roadmap
 
----
-
-## 🎓 Certifications & Learning
-
-Continuously improving through hands-on projects, online courses, and real-world problem-solving in:
-- Advanced Machine Learning & Deep Learning
-- LLM Engineering & Prompt Optimization  
-- Full-Stack Development Best Practices
-- System Design & Architecture Patterns
+- 🎙️ Upgrade Sanjeevani's voice stack for natural Hindi & Garhwali TTS/STT
+- 🌐 Automatic language detection and better Garhwali conversational support
+- 🎨 Roll the Himalayan design system across every page
+- 🧪 Harden the RAG app: guardrails, evals, and production observability
+- 🤝 Contribute to open source in the Indic-language AI space
 
 ---
 
-*"Code is the art of solving problems efficiently. Let's build the future together!"* 🚀
+## 🎨 Unique Approach
+
+I build for people that mainstream software often overlooks.
+
+| Principle | In practice |
+| --- | --- |
+| 🏔️ **Local context first** | Interfaces, colour and imagery drawn from Garhwali culture |
+| 🗣️ **Voice over text** | Voice-first flows for users who may not read or type comfortably |
+| 🛡️ **Safe by design** | Guardrails and triage tiers so AI never over-reaches in health contexts |
+| 🔭 **Observable systems** | If I can't trace it, I can't trust it |
+
+---
+
+### 🌟 *"Build things that matter to the people closest to you — then make them work everywhere."*
+
+### 🤝 Let's Build Something Together
+
+[![Email](https://img.shields.io/badge/Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL_HERE)
+[![GitHub](https://img.shields.io/badge/Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sachinsingh198)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,25&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=35&fontColor=fff&fontAlignY=75" width="100%" />
+
+**⭐️ From [Sachinsingh198](https://github.com/Sachinsingh198) — Made with 💚 in Markdown**
+
+![Profile Views](https://komarev.com/ghpvc/?username=Sachinsingh198&label=Profile%20Views&color=2EA043&style=flat-square)
+
+</div>
