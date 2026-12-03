@@ -9,8 +9,8 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2EA043&center=true&vCenter=true&width=700&lines=Building+AI+for+Hindi+%26+Garhwali+speakers;Enterprise-grade+RAG+with+LangGraph+%26+Guardrails;Voice-first+healthcare+for+rural+Uttarakhand;Always+shipping%2C+always+learning)](https://github.com/Sachinsingh198)
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sachinsingh198)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL_HERE)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_HERE)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sachinsinghfarshwan1234@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sachin-singh-155883287/)
 
 ![Open to Collaborate](https://img.shields.io/badge/🤝_Collaborations-Open-FF8C00?style=for-the-badge&labelColor=8B4000)
 ![Learning](https://img.shields.io/badge/📚_Learning-Active-DC143C?style=for-the-badge&labelColor=8B0000)
@@ -21,25 +21,7 @@
 
 ### 🧭 Quick Navigation
 
-[📊 Stats](#-github-stats) · [👋 About](#-about-me) · [🛠️ Tech Stack](#️-tech-stack) · [🚀 Projects](#-featured-projects) · [🗺️ Roadmap](#️-roadmap) · [🎨 Approach](#-unique-approach) · [🤝 Contact](#-lets-build-something-together)
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20&height=70&section=header&text=GitHub%20Stats&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sachinsingh198&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/Sachinsingh198)
-[![Streak](https://streak-stats.demolab.com/?user=Sachinsingh198&theme=tokyonight&hide_border=true)](https://github.com/Sachinsingh198)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sachinsingh198&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/Sachinsingh198)
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Sachinsingh198&theme=tokyo-night&hide_border=true)](https://github.com/Sachinsingh198)
-
-[![Trophies](https://github-profile-trophy.vercel.app/?username=Sachinsingh198&theme=tokyonight&no-frame=true&row=1&column=7)](https://github.com/Sachinsingh198)
-
-</div>
+[👋 About](#-about-me) · [🛠️ Tech Stack](#️-tech-stack) · [🚀 Featured Projects](#-featured-projects) · [📌 Pinned Repositories](#-pinned-repositories) · [🗺️ Roadmap](#️-roadmap) · [🎨 Approach](#-unique-approach) · [🤝 Contact](#-lets-build-something-together)
 
 ---
 
@@ -65,7 +47,7 @@ const sactus: Developer = {
     languages: ["Python", "JavaScript", "Java", "C++"],
     frontend:  ["React 19", "Vite", "Tailwind CSS", "HTML/CSS"],
     ai_ml:     ["LangGraph", "NeMo Guardrails", "Qdrant", "Groq", "Portkey", "Gemini Embeddings"],
-    tooling:   ["Logfire", "LangSmith", "Git", "Windows/Linux"],
+    tooling:   ["Logfire", "LangSmith", "Git", "GitHub", "VS Code"],
   },
 
   learning:  ["Advanced RAG patterns", "Indic-language speech AI", "System design"],
@@ -81,7 +63,7 @@ const sactus: Developer = {
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=python,js,java,cpp,react,vite,tailwind,html,css,git,vscode&theme=dark&perline=11)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=python,js,java,cpp,html,css,react,vite,tailwind,git,github,vscode,windows&theme=dark&perline=13)](https://skillicons.dev)
 
 </div>
 
@@ -91,19 +73,31 @@ const sactus: Developer = {
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 **Frontend**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS_v4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-**AI / ML & Backend**
+**AI / ML & LLM Tooling**
 
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![NeMo Guardrails](https://img.shields.io/badge/NeMo_Guardrails-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white)
-![NeMo Guardrails](https://img.shields.io/badge/NeMo_Guardrails-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![Portkey](https://img.shields.io/badge/Portkey_AI-000000?style=for-the-badge&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_Embeddings-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+**Observability & Tools**
+
+![Logfire](https://img.shields.io/badge/Logfire-E520E9?style=for-the-badge&logo=pydantic&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
@@ -111,9 +105,9 @@ const sactus: Developer = {
 
 ## 🚀 Featured Projects
 
-### ⭐ Flagship: Sanjeevani — AI Rural Health Triage
+### ⭐ Sanjeevani — AI Rural Health Triage
 
-**Sanjeevani** — *Healthcare that speaks your language.*
+*Healthcare that speaks your language.*
 
 My capstone project: an AI-powered rural health advisory and triage platform built for **Hindi and Garhwali-speaking communities** in Uttarakhand's Garhwal Himalaya.
 
@@ -128,8 +122,20 @@ My capstone project: an AI-powered rural health advisory and triage platform bui
 ![Tailwind](https://img.shields.io/badge/-Tailwind_v4-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![Qdrant](https://img.shields.io/badge/-Qdrant-DC244C?style=flat-square)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 [**→ Explore the repo**](https://github.com/Sachinsingh198/Sanjeevani)
+
+### 🎥 Custom Video Broadcaster
+
+<!-- TODO: add a one-line description and the exact stack you used -->
+A custom-built video broadcasting project. *(Add a short description of what it does and how viewers connect.)*
+
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+[**→ Explore the repo**](https://github.com/Sachinsingh198/Custom-Video-Broadcaster)
 
 ### 🧠 Enterprise-Grade RAG Application
 
@@ -141,20 +147,42 @@ A modular RAG system engineered for reliability rather than demos:
 - 📚 **Qdrant** vector store with Gemini and FastEmbed embeddings
 - 🔭 **Observability** with Logfire and LangSmith
 
-![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![NeMo](https://img.shields.io/badge/-NeMo_Guardrails-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![Qdrant](https://img.shields.io/badge/-Qdrant-DC244C?style=flat-square)
+![Groq](https://img.shields.io/badge/-Groq-F55036?style=flat-square)
+![Portkey](https://img.shields.io/badge/-Portkey-000000?style=flat-square)
+![Logfire](https://img.shields.io/badge/-Logfire-E520E9?style=flat-square&logo=pydantic&logoColor=white)
 
 [**→ Explore the repo**](https://github.com/Sachinsingh198/EnterpriseGradeRagApplication)
 
-### 📌 Pinned Repositories
+### 🔐 TrustSnare
+
+<!-- TODO: add a one-line description and the exact stack you used -->
+A security-focused project. *(Add a short description of what TrustSnare does.)*
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+[**→ Explore the repo**](https://github.com/Sachinsingh198/TrustSnare)
+
+---
+
+## 📌 Pinned Repositories
 
 <div align="center">
 
 [![Sanjeevani](https://github-readme-stats.vercel.app/api/pin/?username=Sachinsingh198&repo=Sanjeevani&theme=tokyonight&hide_border=true)](https://github.com/Sachinsingh198/Sanjeevani)
-[![RAG App](https://github-readme-stats.vercel.app/api/pin/?username=Sachinsingh198&repo=EnterpriseGradeRagApplication&theme=tokyonight&hide_border=true)](https://github.com/Sachinsingh198/EnterpriseGradeRagApplication)
+[![Custom Video Broadcaster](https://github-readme-stats.vercel.app/api/pin/?username=Sachinsingh198&repo=Custom-Video-Broadcaster&theme=tokyonight&hide_border=true)](https://github.com/Sachinsingh198/Custom-Video-Broadcaster)
+
+[![Enterprise RAG](https://github-readme-stats.vercel.app/api/pin/?username=Sachinsingh198&repo=EnterpriseGradeRagApplication&theme=tokyonight&hide_border=true)](https://github.com/Sachinsingh198/EnterpriseGradeRagApplication)
+[![TrustSnare](https://github-readme-stats.vercel.app/api/pin/?username=Sachinsingh198&repo=TrustSnare&theme=tokyonight&hide_border=true)](https://github.com/Sachinsingh198/TrustSnare)
 
 </div>
+
+<!-- TODO: add any other pinned repos using the same pattern:
+[![Name](https://github-readme-stats.vercel.app/api/pin/?username=Sachinsingh198&repo=REPO_NAME&theme=tokyonight&hide_border=true)](https://github.com/Sachinsingh198/REPO_NAME)
+-->
 
 ---
 
@@ -213,7 +241,8 @@ I build for people that mainstream software often overlooks.
 
 ### 🤝 Let's Build Something Together
 
-[![Email](https://img.shields.io/badge/Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL_HERE)
+[![Email](https://img.shields.io/badge/Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sachinsinghfarshwan1234@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sachin-singh-155883287/)
 [![GitHub](https://img.shields.io/badge/Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sachinsingh198)
 
 <div align="center">
