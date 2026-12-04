@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="[https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif](https://drive.google.com/drive/folders/1Mb-2nQS95lY1aXdL9JYSwBObW8NO5ZK2)" width="100%" />
+<img src="https://drive.google.com/uc?export=view&id=1yTRMqywsmd35jN-GNESeSZzacFIQyiUR" width="100%" alt="Animated banner">
 
 # 👨‍💻 Sactus
 
