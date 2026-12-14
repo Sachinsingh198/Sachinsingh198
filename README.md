@@ -1,6 +1,6 @@
-<div align="center">
-
-<img src="https://drive.google.com/uc?export=view&id=1yTRMqywsmd35jN-GNESeSZzacFIQyiUR" width="100%" alt="Animated banner">
+<p align="center">
+  <img src="https://drive.google.com/uc?export=view&id=1yRg8j-rQSe0tiGsIJJR5z-lWgwCTVCFl" alt="Profile Banner" width="100%" />
+</p>
 
 # 👨‍💻 Sactus
 
