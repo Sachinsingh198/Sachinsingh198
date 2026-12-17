@@ -1,121 +1,63 @@
-<p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1yRg8j-rQSe0tiGsIJJR5z-lWgwCTVCFl" alt="Profile Banner" width="100%" />
-</p>
+<div align="center">
+
+<img src="https://drive.google.com/uc?export=view&id=1yRg8j-rQSe0tiGsIJJR5z-lWgwCTVCFl" alt="Sactus profile banner" width="100%" />
 
 # 👨‍💻 Sactus
 
-**B.Tech CSE Student & AI Systems Builder** | Python · React · LangGraph · RAG · Voice AI · Multilingual NLP
+**B.Tech CSE Student · AI Systems Builder**
+Python · React · LangGraph · RAG · Voice AI · Multilingual NLP
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2EA043&center=true&vCenter=true&width=700&lines=Building+AI+for+Hindi+%26+Garhwali+speakers;Enterprise-grade+RAG+with+LangGraph+%26+Guardrails;Voice-first+healthcare+for+rural+Uttarakhand;Always+shipping%2C+always+learning)](https://github.com/Sachinsingh198)
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sachinsingh198)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sachinsinghfarshwan1234@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sachin-singh-155883287/)
+![Profile Views](https://komarev.com/ghpvc/?username=Sachinsingh198&label=Profile%20Views&color=2EA043&style=for-the-badge)
 
-![Open to Collaborate](https://img.shields.io/badge/🤝_Collaborations-Open-FF8C00?style=for-the-badge&labelColor=8B4000)
-![Learning](https://img.shields.io/badge/📚_Learning-Active-DC143C?style=for-the-badge&labelColor=8B0000)
+![Open to Collaborate](https://img.shields.io/badge/🤝_Collaborations-Open-FF8C00?style=flat-square)
+![Learning](https://img.shields.io/badge/📚_Learning-Active-DC143C?style=flat-square)
+![Location](https://img.shields.io/badge/📍_Uttarakhand,_India-2EA043?style=flat-square)
+
+[👋 About](#-about-me) · [🚀 Projects](#-featured-projects) · [🛠️ Stack](#️-tech-stack) · [📊 Stats](#-github-stats) · [🗺️ Roadmap](#️-roadmap) · [🤝 Contact](#-lets-build-something-together)
 
 </div>
 
 ---
-
-### 🧭 Quick Navigation
-
-[👋 About](#-about-me) · [🛠️ Tech Stack](#️-tech-stack) · [🚀 Featured Projects](#-featured-projects) · [📌 Pinned Repositories](#-pinned-repositories) · [🗺️ Roadmap](#️-roadmap) · [🎨 Approach](#-unique-approach) · [🤝 Contact](#-lets-build-something-together)
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=11,20,24&height=70&section=header&text=About%20Me&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
 
 ## 👋 About Me
 
-```ts
-const sactus: Developer = {
-  name:     "Sactus",
-  role:     "B.Tech CSE Student & AI Systems Builder",
-  college:  "Institute of Technology, Gopeshwar (VMSB Uttarakhand Technical University)",
-  location: "🏔️ Uttarakhand, India",
+I build AI for people that mainstream software often overlooks, starting with the Hindi and Garhwali-speaking communities of Uttarakhand's Garhwal Himalaya. I'm a B.Tech CSE student at the **Institute of Technology, Gopeshwar** (VMSB Uttarakhand Technical University), and I care about systems that are useful, culturally grounded, tested and observable.
 
-  focus: [
-    "🩺 AI health triage for Hindi & Garhwali speakers (Project Sanjeevani)",
-    "🧠 Enterprise-grade RAG with LangGraph, guardrails & observability",
-    "🎙️ Voice AI — multilingual STT, TTS and voice consultation flows",
-    "🎨 Culturally grounded UI/UX for low-resource language communities",
-  ],
-
-  stack: {
-    languages: ["Python", "JavaScript", "Java", "C++"],
-    frontend:  ["React 19", "Vite", "Tailwind CSS", "HTML/CSS"],
-    ai_ml:     ["LangGraph", "NeMo Guardrails", "Qdrant", "Groq", "Portkey", "Gemini Embeddings"],
-    tooling:   ["Logfire", "LangSmith", "Git", "GitHub", "VS Code"],
-  },
-
-  learning:  ["Advanced RAG patterns", "Indic-language speech AI", "System design"],
-  principle: "Useful · Culturally grounded · Tested · Always improving",
-};
-```
+- 🩺 **Now building:** Project Sanjeevani, an AI health triage platform for rural communities
+- 🧠 **Also working on:** an enterprise-grade RAG system with guardrails and observability
+- 🎙️ **Exploring:** Indic-language speech AI (multilingual STT/TTS and voice consultation flows)
+- 📚 **Learning:** advanced RAG patterns, system design
+- 🤝 **Open to:** collaborations, especially in Indic-language AI and open source
+- 📫 **Reach me:** [email](mailto:sachinsinghfarshwan1234@gmail.com) or [LinkedIn](https://www.linkedin.com/in/sachin-singh-155883287/)
 
 ---
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=20,24,25&height=70&section=header&text=Tech%20Stack&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-[![Skills](https://skillicons.dev/icons?i=python,js,java,cpp,html,css,react,vite,tailwind,git,github,vscode,windows&theme=dark&perline=13)](https://skillicons.dev)
-
-</div>
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS_v4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-**AI / ML & LLM Tooling**
-
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![NeMo Guardrails](https://img.shields.io/badge/NeMo_Guardrails-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white)
-![Portkey](https://img.shields.io/badge/Portkey_AI-000000?style=for-the-badge&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_Embeddings-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-
-**Observability & Tools**
-
-![Logfire](https://img.shields.io/badge/Logfire-E520E9?style=for-the-badge&logo=pydantic&logoColor=white)
-![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=24,25,6&height=70&section=header&text=Featured%20Projects&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
 
 ## 🚀 Featured Projects
 
-### ⭐ Sanjeevani — AI Rural Health Triage
-
+### ⭐ Sanjeevani: AI Rural Health Triage
 *Healthcare that speaks your language.*
 
-My capstone project: an AI-powered rural health advisory and triage platform built for **Hindi and Garhwali-speaking communities** in Uttarakhand's Garhwal Himalaya.
+My capstone project: an AI-powered rural health advisory and triage platform for **Hindi and Garhwali-speaking communities**.
 
 - 🗣️ **Multilingual voice consultation** in Hindi and Garhwali
-- 🩺 **LangGraph-based triage logic** backed by a Qdrant RAG knowledge base
-- 👥 **Three roles** — patients, ASHA (community health) workers, and admins
+- 🩺 **LangGraph triage logic** backed by a Qdrant RAG knowledge base
+- 👥 **Three roles:** patients, ASHA (community health) workers, and admins
 - 🌿 **Ayurvedic remedy suggestions**, eye screening, and offline patient logging
-- 🎨 **Himalayan design system** — deodar-pine green, aipan-art ochre CTAs, mountain-ridge motifs, tilak-style triage badges
+- 🎨 **Himalayan design system:** deodar-pine green, aipan-art ochre CTAs, mountain-ridge motifs, tilak-style triage badges
+
+```mermaid
+flowchart LR
+    A[🎙️ Voice input<br/>Hindi / Garhwali] --> B[STT]
+    B --> C[🧭 LangGraph triage]
+    C <--> D[(📚 Qdrant<br/>knowledge base)]
+    C --> E[🩺 Triage tier +<br/>advice]
+    E --> F[🔊 TTS response]
+```
 
 ![React](https://img.shields.io/badge/-React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
@@ -126,26 +68,25 @@ My capstone project: an AI-powered rural health advisory and triage platform bui
 
 [**→ Explore the repo**](https://github.com/Sachinsingh198/Sanjeevani)
 
-### 🎥 Custom Video Broadcaster
-
-<!-- TODO: add a one-line description and the exact stack you used -->
-A custom-built video broadcasting project. *(Add a short description of what it does and how viewers connect.)*
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-[**→ Explore the repo**](https://github.com/Sachinsingh198/Custom-Video-Broadcaster)
+---
 
 ### 🧠 Enterprise-Grade RAG Application
+A modular RAG system engineered for reliability rather than demos.
 
-A modular RAG system engineered for reliability rather than demos:
-
-- 🔀 **LangGraph orchestration** — planner → retriever → responder pipeline with explicit state
-- 🛡️ **NeMo Guardrails + Colang rules** — custom `self_check_input` rail to block off-topic queries
+- 🔀 **LangGraph orchestration:** planner → retriever → responder pipeline with explicit state
+- 🛡️ **NeMo Guardrails + Colang:** custom `self_check_input` rail that blocks off-topic queries
 - 🌐 **Portkey AI gateway** in front of Groq-hosted `gpt-oss-20b`
 - 📚 **Qdrant** vector store with Gemini and FastEmbed embeddings
 - 🔭 **Observability** with Logfire and LangSmith
+
+```mermaid
+flowchart LR
+    Q[User query] --> G{🛡️ Guardrails}
+    G -- off-topic --> X[Blocked]
+    G -- allowed --> P[Planner] --> R[Retriever] --> S[Responder]
+    R <--> V[(Qdrant)]
+    S --> A[Answer]
+```
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
@@ -157,44 +98,62 @@ A modular RAG system engineered for reliability rather than demos:
 
 [**→ Explore the repo**](https://github.com/Sachinsingh198/EnterpriseGradeRagApplication)
 
-### 🔐 TrustSnare
+---
 
-<!-- TODO: add a one-line description and the exact stack you used -->
-A security-focused project. *(Add a short description of what TrustSnare does.)*
+### More projects
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-[**→ Explore the repo**](https://github.com/Sachinsingh198/TrustSnare)
+| Project | What it is | Stack |
+| --- | --- | --- |
+| 🎥 [**Custom Video Broadcaster**](https://github.com/Sachinsingh198/Custom-Video-Broadcaster) | <!-- TODO: one line on what it does and how viewers connect --> Custom-built video broadcasting project | JavaScript · HTML · CSS |
+| 🔐 [**TrustSnare**](https://github.com/Sachinsingh198/TrustSnare) | <!-- TODO: one line on what TrustSnare does --> Security-focused project | Python |
 
 ---
 
-## 📌 Pinned Repositories
+## 🛠️ Tech Stack
+
+| | |
+| --- | --- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_v4-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
+| **AI / LLM** | ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![NeMo Guardrails](https://img.shields.io/badge/NeMo_Guardrails-76B900?style=flat-square&logo=nvidia&logoColor=white) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square) ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square) ![Portkey](https://img.shields.io/badge/Portkey-000000?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini_Embeddings-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) |
+| **Observability & tools** | ![Logfire](https://img.shields.io/badge/Logfire-E520E9?style=flat-square&logo=pydantic&logoColor=white) ![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
+
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
 
-<a href="https://github.com/Sachinsingh198/Sanjeevani">
-  <img src="https://opengraph.githubassets.com/1/Sachinsingh198/Sanjeevani" alt="Sanjeevani" width="48%">
-</a>
-<a href="https://github.com/Sachinsingh198/Video-broadcaster">
-  <img src="https://opengraph.githubassets.com/1/Sachinsingh198/Video-broadcaster" alt="Video Broadcaster" width="48%">
-</a>
+<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Sachinsingh198&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sachinsingh198&layout=compact&theme=tokyonight&hide_border=true" />
 
-<a href="https://github.com/Sachinsingh198/Enterprise-RAG-App">
-  <img src="https://opengraph.githubassets.com/1/Sachinsingh198/Enterprise-RAG-App" alt="Enterprise RAG" width="48%">
-</a>
-<a href="https://github.com/Sachinsingh198/TrustSnare">
-  <img src="https://opengraph.githubassets.com/1/Sachinsingh198/TrustSnare" alt="TrustSnare" width="48%">
-</a>
+<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Sachinsingh198&theme=tokyonight&hide_border=true" />
 
 </div>
 
-<!-- TODO: add any other pinned repos using the same pattern:
-[![Name](https://github-readme-stats.vercel.app/api/pin/?username=Sachinsingh198&repo=REPO_NAME&theme=tokyonight&hide_border=true)](https://github.com/Sachinsingh198/REPO_NAME)
--->
+---
+
+## 🎨 How I Build
+
+| Principle | In practice |
+| --- | --- |
+| 🏔️ **Local context first** | Interfaces, colour and imagery drawn from Garhwali culture |
+| 🗣️ **Voice over text** | Voice-first flows for users who may not read or type comfortably |
+| 🛡️ **Safe by design** | Guardrails and triage tiers so AI never over-reaches in health contexts |
+| 🔭 **Observable systems** | If I can't trace it, I can't trust it |
 
 ---
 
-### 💡 What I'm Building
+## 🗺️ Roadmap
+
+- [ ] 🎙️ Upgrade Sanjeevani's voice stack for natural Hindi & Garhwali TTS/STT
+- [ ] 🌐 Automatic language detection and better Garhwali conversational support
+- [ ] 🎨 Roll the Himalayan design system across every page
+- [ ] 🧪 Harden the RAG app: guardrails, evals, and production observability
+- [ ] 🤝 Contribute to open source in the Indic-language AI space
+
+<details>
+<summary><b>🧩 Current focus map</b></summary>
 
 ```mermaid
 graph TB
@@ -218,36 +177,13 @@ graph TB
     style D fill:#FFD93D,color:#000
 ```
 
----
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,20,25&height=70&section=header&text=Roadmap&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
-
-## 🗺️ Roadmap
-
-- 🎙️ Upgrade Sanjeevani's voice stack for natural Hindi & Garhwali TTS/STT
-- 🌐 Automatic language detection and better Garhwali conversational support
-- 🎨 Roll the Himalayan design system across every page
-- 🧪 Harden the RAG app: guardrails, evals, and production observability
-- 🤝 Contribute to open source in the Indic-language AI space
+</details>
 
 ---
 
-## 🎨 Unique Approach
+## 🤝 Let's Build Something Together
 
-I build for people that mainstream software often overlooks.
-
-| Principle | In practice |
-| --- | --- |
-| 🏔️ **Local context first** | Interfaces, colour and imagery drawn from Garhwali culture |
-| 🗣️ **Voice over text** | Voice-first flows for users who may not read or type comfortably |
-| 🛡️ **Safe by design** | Guardrails and triage tiers so AI never over-reaches in health contexts |
-| 🔭 **Observable systems** | If I can't trace it, I can't trust it |
-
----
-
-### 🌟 *"Build things that matter to the people closest to you — then make them work everywhere."*
-
-### 🤝 Let's Build Something Together
+If you work on Indic-language AI, voice interfaces, healthcare tech for underserved communities, or reliable RAG systems, I'd love to talk.
 
 [![Email](https://img.shields.io/badge/Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sachinsinghfarshwan1234@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sachin-singh-155883287/)
@@ -255,10 +191,8 @@ I build for people that mainstream software often overlooks.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,25&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=35&fontColor=fff&fontAlignY=75" width="100%" />
+### 🌟 *"Build things that matter to the people closest to you, then make them work everywhere."*
 
-**⭐️ From [Sachinsingh198](https://github.com/Sachinsingh198) — Made with 💚 in Markdown**
-
-![Profile Views](https://komarev.com/ghpvc/?username=Sachinsingh198&label=Profile%20Views&color=2EA043&style=flat-square)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,25&height=120&section=footer" width="100%" alt="" />
 
 </div>
